@@ -1,0 +1,14 @@
+---
+description: Aftermarket specs are the source of truth for features and layers.
+alwaysApply: true
+---
+
+# Aftermarket
+
+Before implementing or changing a feature, read `docs/specs/README.md` and the matching spec file.
+
+- Engine is `src/` (humans merge). Catalog is `content/` JSON (closed verbs, no code in JSON).
+- Do not mix layers. New mechanics = one new engine verb + a content file that uses it.
+- Keep slices small. Honor each spec’s **Done when** and **Out of scope**.
+- Seeds only for handmade content (see `docs/specs/overview.md`).
+- Project and inbound contributions are MIT (`LICENSE`, `CONTRIBUTING.md`).
