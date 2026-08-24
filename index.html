@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aftermarket</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game"></canvas>
+      <div id="hud">
+        <div class="hud-left">
+          <div class="brand">AFTERMARKET</div>
+          <div id="hud-run" class="muted">Night Shift · Wave 1</div>
+        </div>
+        <div class="hud-center">
+          <div id="hud-hp" class="hp"></div>
+        </div>
+        <div class="hud-right">
+          <span id="hud-user" class="muted">guest</span>
+          <button id="btn-auth" type="button">Sign in</button>
+          <button id="btn-board" type="button">Board</button>
+        </div>
+      </div>
+      <div id="hint" class="hint">WASD / arrows to steer · the gun aims for you</div>
+
+      <div id="shop" class="overlay hidden">
+        <div class="panel">
+          <p class="kicker">Night market</p>
+          <h2>Bolt on one part</h2>
+          <p class="muted">Community catalog. Pick one. The rest wait in the pile.</p>
+          <div id="shop-cards" class="cards"></div>
+        </div>
+      </div>
+
+      <div id="dead" class="overlay hidden">
+        <div class="panel">
+          <p class="kicker">Run over</p>
+          <h2 id="dead-title">Wrecked</h2>
+          <p id="dead-stats" class="muted"></p>
+          <p id="dead-post" class="muted"></p>
+          <div class="row">
+            <button id="btn-restart" class="primary" type="button">Run again</button>
+            <button id="btn-dead-board" type="button">Leaderboard</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="board" class="overlay hidden">
+        <div class="panel wide">
+          <p class="kicker">Night Shift</p>
+          <h2>Leaderboard</h2>
+          <p class="muted">Same GitHub name as the issue you file. Scores store the catalog sha.</p>
+          <ol id="board-list" class="board-list"></ol>
+          <button id="btn-board-close" type="button">Back</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
